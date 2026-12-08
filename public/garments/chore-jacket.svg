@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="1994 French Workwear Chore Jacket">
+  <rect width="480" height="600" fill="#F4EFE7"/>
+  <defs>
+    <linearGradient id="choreBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#315984"/>
+      <stop offset="55%" stop-color="#284B70"/>
+      <stop offset="100%" stop-color="#1E3A57"/>
+    </linearGradient>
+    <pattern id="twill" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.5"/>
+    </pattern>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#1A1816" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- Subtle floor shadow -->
+  <ellipse cx="240" cy="532" rx="138" ry="16" fill="#1A1816" opacity="0.07"/>
+
+  <g filter="url(#softShadow)">
+    <!-- Sleeves -->
+    <path d="M148 138 L78 212 L68 410 L118 416 L142 252 Z" fill="#234365" stroke="#182F47" stroke-width="2"/>
+    <path d="M332 138 L402 212 L412 410 L362 416 L338 252 Z" fill="#234365" stroke="#182F47" stroke-width="2"/>
+    <!-- Cuffs -->
+    <path d="M69 384 L119 390 L118 416 L68 410 Z" fill="#1E3A57" stroke="#182F47" stroke-width="1.5"/>
+    <path d="M411 384 L361 390 L362 416 L412 410 Z" fill="#1E3A57" stroke="#182F47" stroke-width="1.5"/>
+
+    <!-- Main Jacket Body -->
+    <path d="M148 138 L194 118 L240 132 L286 118 L332 138 L344 486 L136 486 Z" fill="url(#choreBody)" stroke="#182F47" stroke-width="2"/>
+    <path d="M148 138 L194 118 L240 132 L286 118 L332 138 L344 486 L136 486 Z" fill="url(#twill)"/>
+
+    <!-- Inner Collar Lining -->
+    <path d="M196 118 Q240 148 284 118 L272 104 Q240 116 208 104 Z" fill="#162B41"/>
+    <!-- Folded Workwear Collar -->
+    <path d="M194 118 L166 154 L222 172 L240 144 Z" fill="#315984" stroke="#182F47" stroke-width="1.8"/>
+    <path d="M286 118 L314 154 L258 172 L240 144 Z" fill="#315984" stroke="#182F47" stroke-width="1.8"/>
+
+    <!-- Center Placket -->
+    <rect x="230" y="144" width="20" height="342" fill="#234365" stroke="#182F47" stroke-width="1.2"/>
+
+    <!-- Top-stitching accents -->
+    <line x1="234" y1="150" x2="234" y2="482" stroke="#D6C5A3" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="246" y1="150" x2="246" y2="482" stroke="#D6C5A3" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <!-- Chest Patch Pocket (Left) -->
+    <rect x="266" y="218" width="54" height="62" rx="3" fill="#25476B" stroke="#182F47" stroke-width="1.6"/>
+    <line x1="269" y1="226" x2="317" y2="226" stroke="#D6C5A3" stroke-opacity="0.45" stroke-width="1.2"/>
+
+    <!-- Lower Patch Pockets -->
+    <rect x="152" y="346" width="66" height="86" rx="4" fill="#25476B" stroke="#182F47" stroke-width="1.6"/>
+    <rect x="262" y="346" width="66" height="86" rx="4" fill="#25476B" stroke="#182F47" stroke-width="1.6"/>
+    <line x1="156" y1="356" x2="214" y2="356" stroke="#D6C5A3" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="266" y1="356" x2="324" y2="356" stroke="#D6C5A3" stroke-opacity="0.45" stroke-width="1.2"/>
+
+    <!-- Corozo Buttons -->
+    <circle cx="240" cy="186" r="6" fill="#D6C5A3" stroke="#5A4C34" stroke-width="1.5"/>
+    <circle cx="240" cy="248" r="6" fill="#D6C5A3" stroke="#5A4C34" stroke-width="1.5"/>
+    <circle cx="240" cy="310" r="6" fill="#D6C5A3" stroke="#5A4C34" stroke-width="1.5"/>
+    <circle cx="240" cy="372" r="6" fill="#D6C5A3" stroke="#5A4C34" stroke-width="1.5"/>
+    <circle cx="240" cy="434" r="6" fill="#D6C5A3" stroke="#5A4C34" stroke-width="1.5"/>
+  </g>
+
+  <!-- Minimal archival label -->
+  <text x="240" y="564" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5E5850" letter-spacing="2">ARCHIVE NO. 01 · 1994 MOLEKSIN CHORE</text>
+</svg>

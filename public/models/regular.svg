@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" width="480" height="640" role="img" aria-label="Regular adult model preset">
+  <defs>
+    <linearGradient id="bgRegular" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F0E7"/>
+      <stop offset="100%" stop-color="#E8E0D4"/>
+    </linearGradient>
+    <radialGradient id="spotRegular" cx="50%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="640" fill="url(#bgRegular)"/>
+  <rect width="480" height="640" fill="url(#spotRegular)"/>
+  <line x1="0" y1="564" x2="480" y2="564" stroke="#D5CBBC" stroke-width="1"/>
+  <ellipse cx="240" cy="574" rx="74" ry="11" fill="#1A1816" opacity="0.11"/>
+
+  <!-- Hair back -->
+  <ellipse cx="240" cy="116" rx="34" ry="34" fill="#3D2B1F"/>
+
+  <!-- Neck -->
+  <rect x="227" y="144" width="26" height="30" rx="10" fill="#C79B76"/>
+
+  <!-- Head -->
+  <ellipse cx="240" cy="122" rx="29" ry="34" fill="#D9B08C"/>
+  <!-- Hair top -->
+  <path d="M210 118 Q214 86 242 86 Q268 88 270 118 Q258 102 240 104 Q222 104 210 118 Z" fill="#3D2B1F"/>
+  <path d="M228 123 Q232 121 235 123" fill="none" stroke="#4D3526" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M245 123 Q248 121 252 123" fill="none" stroke="#4D3526" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M234 138 Q240 142 246 138" fill="none" stroke="#A66A52" stroke-width="1.7" stroke-linecap="round"/>
+
+  <!-- Arms -->
+  <path d="M178 174 L148 268 L153 364 L172 364 L176 274 L192 214 Z" fill="#D9B08C"/>
+  <path d="M302 174 L332 268 L327 364 L308 364 L304 274 L288 214 Z" fill="#D9B08C"/>
+
+  <!-- Trousers -->
+  <path d="M190 338 L290 338 L298 554 L252 554 L240 412 L228 554 L182 554 Z" fill="#363330"/>
+  <line x1="240" y1="338" x2="240" y2="408" stroke="#242220" stroke-width="1.5"/>
+  <!-- Shoes -->
+  <ellipse cx="205" cy="562" rx="24" ry="8" fill="#1F1D1B"/>
+  <ellipse cx="275" cy="562" rx="24" ry="8" fill="#1F1D1B"/>
+
+  <!-- Base Studio Tee -->
+  <path d="M176 174 L216 162 Q240 182 264 162 L304 174 L320 226 L296 236 L288 212 L287 342 L193 342 L192 212 L184 236 L160 226 Z" fill="#EFEAE1" stroke="#D1C7B8" stroke-width="1.5"/>
+
+  <text x="24" y="614" font-family="ui-monospace, monospace" font-size="11" fill="#7A7268" letter-spacing="1.2">PRESET · REGULAR (171 CM / CHEST 95 CM)</text>
+</svg>

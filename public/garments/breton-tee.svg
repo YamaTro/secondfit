@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="Early-2000s Breton Heavy Jersey Tee">
+  <rect width="480" height="600" fill="#F4EFE7"/>
+  <defs>
+    <pattern id="bretonStripes" width="480" height="28" patternUnits="userSpaceOnUse">
+      <rect width="480" height="28" fill="#F7F3EC"/>
+      <rect y="16" width="480" height="8" fill="#2F2621"/>
+    </pattern>
+    <clipPath id="teeClip">
+      <path d="M148 142 L74 202 L106 278 L152 248 L148 474 L332 474 L328 248 L374 278 L406 202 L332 142 L288 126 Q240 152 192 126 Z"/>
+    </clipPath>
+    <filter id="teeShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#1A1816" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="240" cy="520" rx="130" ry="14" fill="#1A1816" opacity="0.07"/>
+
+  <g filter="url(#teeShadow)">
+    <!-- Solid cream top yoke + striped lower body -->
+    <g clip-path="url(#teeClip)">
+      <rect x="60" y="110" width="360" height="380" fill="url(#bretonStripes)"/>
+      <rect x="60" y="110" width="360" height="86" fill="#F7F3EC"/>
+    </g>
+
+    <!-- Outline -->
+    <path d="M148 142 L74 202 L106 278 L152 248 L148 474 L332 474 L328 248 L374 278 L406 202 L332 142 L288 126 Q240 152 192 126 Z" fill="none" stroke="#3D342E" stroke-width="1.8"/>
+
+    <!-- Boat Neck Binding -->
+    <path d="M190 126 Q240 154 290 126 Q282 114 240 120 Q198 114 190 126 Z" fill="#E6DFD3" stroke="#3D342E" stroke-width="1.5"/>
+
+    <!-- Subtle woven red archive tab on hem -->
+    <rect x="306" y="460" width="16" height="8" rx="1" fill="#A54A2A"/>
+  </g>
+
+  <text x="240" y="564" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5E5850" letter-spacing="2">ARCHIVE NO. 05 · 2003 BRETON JERSEY</text>
+</svg>

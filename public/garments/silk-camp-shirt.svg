@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="Y2K Raw Silk Camp-Collar Shirt">
+  <rect width="480" height="600" fill="#F4EFE7"/>
+  <defs>
+    <linearGradient id="sageSilk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#62846C"/>
+      <stop offset="55%" stop-color="#53725C"/>
+      <stop offset="100%" stop-color="#3F5947"/>
+    </linearGradient>
+    <pattern id="silkSlub" width="20" height="10" patternUnits="userSpaceOnUse">
+      <line x1="2" y1="4" x2="14" y2="4" stroke="#E3DAC8" stroke-opacity="0.14" stroke-width="1"/>
+      <line x1="8" y1="9" x2="19" y2="9" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="0.9"/>
+    </pattern>
+    <filter id="silkShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#1A1816" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="240" cy="526" rx="142" ry="15" fill="#1A1816" opacity="0.07"/>
+
+  <g filter="url(#silkShadow)">
+    <!-- Relaxed Short Sleeves -->
+    <path d="M138 140 L76 206 L104 288 L152 256 Z" fill="#4B6854" stroke="#2F4435" stroke-width="1.8"/>
+    <path d="M342 140 L404 206 L376 288 L328 256 Z" fill="#4B6854" stroke="#2F4435" stroke-width="1.8"/>
+
+    <!-- Boxy Shirt Body -->
+    <path d="M138 140 L192 120 L240 166 L288 120 L342 140 L352 486 L128 486 Z" fill="url(#sageSilk)" stroke="#2F4435" stroke-width="1.8"/>
+    <path d="M138 140 L192 120 L240 166 L288 120 L342 140 L352 486 L128 486 Z" fill="url(#silkSlub)"/>
+
+    <!-- Open Camp Collar -->
+    <path d="M192 120 L240 166 L288 120 L272 110 Q240 124 208 110 Z" fill="#324839"/>
+    <path d="M192 120 L156 164 L208 194 L240 166 Z" fill="#678A71" stroke="#2F4435" stroke-width="1.6"/>
+    <path d="M288 120 L324 164 L272 194 L240 166 Z" fill="#678A71" stroke="#2F4435" stroke-width="1.6"/>
+
+    <!-- Center Button Seam -->
+    <line x1="240" y1="166" x2="240" y2="486" stroke="#2F4435" stroke-width="1.6"/>
+
+    <!-- Soft Chest Pocket -->
+    <path d="M268 232 H324 V294 Q296 306 268 294 Z" fill="#4B6854" stroke="#2F4435" stroke-width="1.5"/>
+
+    <!-- Mother of Pearl Buttons -->
+    <circle cx="240" cy="212" r="5" fill="#EFE8DA" stroke="#7A7366" stroke-width="1.2"/>
+    <circle cx="240" cy="274" r="5" fill="#EFE8DA" stroke="#7A7366" stroke-width="1.2"/>
+    <circle cx="240" cy="336" r="5" fill="#EFE8DA" stroke="#7A7366" stroke-width="1.2"/>
+    <circle cx="240" cy="398" r="5" fill="#EFE8DA" stroke="#7A7366" stroke-width="1.2"/>
+    <circle cx="240" cy="456" r="5" fill="#EFE8DA" stroke="#7A7366" stroke-width="1.2"/>
+
+    <!-- Side Hem Vents -->
+    <line x1="130" y1="472" x2="350" y2="472" stroke="#E3DAC8" stroke-opacity="0.25" stroke-width="1.2"/>
+  </g>
+
+  <text x="240" y="564" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5E5850" letter-spacing="2">ARCHIVE NO. 03 · 2001 RAW SILK CAMP SHIRT</text>
+</svg>

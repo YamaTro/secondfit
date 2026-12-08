@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" width="480" height="640" role="img" aria-label="Petite adult model preset">
+  <defs>
+    <linearGradient id="bgPetite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F1E9"/>
+      <stop offset="100%" stop-color="#EAE2D6"/>
+    </linearGradient>
+    <radialGradient id="studioSpot" cx="50%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="640" fill="url(#bgPetite)"/>
+  <rect width="480" height="640" fill="url(#studioSpot)"/>
+  <line x1="0" y1="564" x2="480" y2="564" stroke="#D5CBBC" stroke-width="1"/>
+  <ellipse cx="240" cy="574" rx="68" ry="11" fill="#1A1816" opacity="0.11"/>
+
+  <!-- Hair back -->
+  <ellipse cx="240" cy="144" rx="37" ry="42" fill="#231B17"/>
+  <path d="M203 144 Q198 184 212 196 L268 196 Q282 184 277 144 Z" fill="#231B17"/>
+
+  <!-- Neck -->
+  <rect x="228" y="168" width="24" height="28" rx="10" fill="#B57B56"/>
+
+  <!-- Head -->
+  <ellipse cx="240" cy="146" rx="28" ry="33" fill="#C68D67"/>
+  <!-- Minimal editorial hair fringe & features -->
+  <path d="M210 138 Q226 112 248 114 Q268 118 270 140 Q254 126 236 128 Q220 129 210 138 Z" fill="#231B17"/>
+  <path d="M229 147 Q232 145 235 147" fill="none" stroke="#3D261A" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M245 147 Q248 145 251 147" fill="none" stroke="#3D261A" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M235 161 Q240 165 245 161" fill="none" stroke="#8C4F38" stroke-width="1.7" stroke-linecap="round"/>
+
+  <!-- Arms (relaxed stance) -->
+  <path d="M188 196 L160 278 L164 366 L181 366 L184 282 L198 228 Z" fill="#C68D67"/>
+  <path d="M292 196 L320 278 L316 366 L299 366 L296 282 L282 228 Z" fill="#C68D67"/>
+
+  <!-- Legs / Trousers -->
+  <path d="M196 340 L284 340 L292 554 L250 554 L240 420 L230 554 L188 554 Z" fill="#363330"/>
+  <line x1="240" y1="340" x2="240" y2="414" stroke="#242220" stroke-width="1.5"/>
+  <!-- Minimal shoes -->
+  <ellipse cx="209" cy="562" rx="22" ry="8" fill="#1F1D1B"/>
+  <ellipse cx="271" cy="562" rx="22" ry="8" fill="#1F1D1B"/>
+
+  <!-- Base Studio Tee -->
+  <path d="M186 196 L218 184 Q240 202 262 184 L294 196 L308 242 L288 250 L282 228 L280 344 L200 344 L198 228 L192 250 L172 242 Z" fill="#EFEAE1" stroke="#D1C7B8" stroke-width="1.5"/>
+
+  <!-- Subtle Studio Height Reference Tag -->
+  <text x="24" y="614" font-family="ui-monospace, monospace" font-size="11" fill="#7A7268" letter-spacing="1.2">PRESET · PETITE (157 CM / CHEST 84 CM)</text>
+</svg>

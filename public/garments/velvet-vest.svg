@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="1970s Mulberry Velvet Studio Vest">
+  <rect width="480" height="600" fill="#F4EFE7"/>
+  <defs>
+    <linearGradient id="velvetGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7B344C"/>
+      <stop offset="45%" stop-color="#63283B"/>
+      <stop offset="100%" stop-color="#431725"/>
+    </linearGradient>
+    <linearGradient id="velvetSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.18"/>
+    </linearGradient>
+    <filter id="vestShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#1A1816" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="240" cy="524" rx="126" ry="14" fill="#1A1816" opacity="0.07"/>
+
+  <g filter="url(#vestShadow)">
+    <!-- Inner Neck Back -->
+    <path d="M188 118 Q240 144 292 118 L280 108 Q240 120 200 108 Z" fill="#32101B"/>
+
+    <!-- Sleeveless Boxy Studio Vest Silhouette -->
+    <path d="M152 134 L190 118 L240 226 L290 118 L328 134 Q314 218 342 268 L348 482 L132 482 L138 268 Q166 218 152 134 Z" fill="url(#velvetGrad)" stroke="#32101B" stroke-width="2"/>
+    <path d="M152 134 L190 118 L240 226 L290 118 L328 134 Q314 218 342 268 L348 482 L132 482 L138 268 Q166 218 152 134 Z" fill="url(#velvetSheen)"/>
+
+    <!-- Center Seam -->
+    <line x1="240" y1="226" x2="240" y2="482" stroke="#32101B" stroke-width="2"/>
+
+    <!-- Deep Patch Pockets -->
+    <rect x="150" y="344" width="70" height="84" rx="4" fill="#542031" stroke="#32101B" stroke-width="1.6"/>
+    <rect x="260" y="344" width="70" height="84" rx="4" fill="#542031" stroke="#32101B" stroke-width="1.6"/>
+
+    <!-- Brass Vintage Buttons -->
+    <circle cx="240" cy="264" r="6" fill="#D4AF6A" stroke="#6E5423" stroke-width="1.4"/>
+    <circle cx="240" cy="322" r="6" fill="#D4AF6A" stroke="#6E5423" stroke-width="1.4"/>
+    <circle cx="240" cy="380" r="6" fill="#D4AF6A" stroke="#6E5423" stroke-width="1.4"/>
+    <circle cx="240" cy="438" r="6" fill="#D4AF6A" stroke="#6E5423" stroke-width="1.4"/>
+  </g>
+
+  <text x="240" y="564" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5E5850" letter-spacing="2">ARCHIVE NO. 06 · 1978 VELVET STUDIO VEST</text>
+</svg>

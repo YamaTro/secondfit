@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" width="480" height="640" role="img" aria-label="Tall adult model preset">
+  <defs>
+    <linearGradient id="bgTall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F0E8"/>
+      <stop offset="100%" stop-color="#E7DFD2"/>
+    </linearGradient>
+    <radialGradient id="spotTall" cx="50%" cy="28%" r="56%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="640" fill="url(#bgTall)"/>
+  <rect width="480" height="640" fill="url(#spotTall)"/>
+  <line x1="0" y1="564" x2="480" y2="564" stroke="#D5CBBC" stroke-width="1"/>
+  <ellipse cx="240" cy="574" rx="76" ry="11" fill="#1A1816" opacity="0.11"/>
+
+  <!-- Neck -->
+  <rect x="226" y="120" width="28" height="32" rx="10" fill="#D5AD90"/>
+
+  <!-- Head -->
+  <ellipse cx="240" cy="96" rx="28" ry="34" fill="#E6C5AC"/>
+  <!-- Short textured hair -->
+  <path d="M210 92 Q212 58 242 58 Q269 60 270 92 Q256 76 238 78 Q222 79 210 92 Z" fill="#5C432D"/>
+  <path d="M228 97 Q232 95 235 97" fill="none" stroke="#5A4232" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M245 97 Q248 95 252 97" fill="none" stroke="#5A4232" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M234 112 Q240 115 246 112" fill="none" stroke="#B57E66" stroke-width="1.7" stroke-linecap="round"/>
+
+  <!-- Arms (longer reach) -->
+  <path d="M170 152 L140 258 L144 374 L164 374 L168 264 L188 198 Z" fill="#E6C5AC"/>
+  <path d="M310 152 L340 258 L336 374 L316 374 L312 264 L292 198 Z" fill="#E6C5AC"/>
+
+  <!-- Trousers (elongated proportions) -->
+  <path d="M186 334 L294 334 L300 554 L252 554 L240 404 L228 554 L180 554 Z" fill="#363330"/>
+  <line x1="240" y1="334" x2="240" y2="400" stroke="#242220" stroke-width="1.5"/>
+  <!-- Shoes -->
+  <ellipse cx="204" cy="562" rx="25" ry="8" fill="#1F1D1B"/>
+  <ellipse cx="276" cy="562" rx="25" ry="8" fill="#1F1D1B"/>
+
+  <!-- Base Studio Tee -->
+  <path d="M168 152 L214 140 Q240 160 266 140 L312 152 L328 212 L302 222 L292 196 L290 338 L190 338 L188 196 L178 222 L152 212 Z" fill="#EFEAE1" stroke="#D1C7B8" stroke-width="1.5"/>
+
+  <text x="24" y="614" font-family="ui-monospace, monospace" font-size="11" fill="#7A7268" letter-spacing="1.2">PRESET · TALL (185 CM / CHEST 102 CM)</text>
+</svg>

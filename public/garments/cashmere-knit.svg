@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="1980s Oatmeal Cashmere Fisherman Knit">
+  <rect width="480" height="600" fill="#F4EFE7"/>
+  <defs>
+    <linearGradient id="oatmeal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E3D9C9"/>
+      <stop offset="100%" stop-color="#CFC1AC"/>
+    </linearGradient>
+    <pattern id="cablePattern" width="24" height="32" patternUnits="userSpaceOnUse">
+      <path d="M6 0 C14 8, 14 24, 6 32" fill="none" stroke="#9E8E76" stroke-opacity="0.32" stroke-width="2.2"/>
+      <path d="M18 0 C10 8, 10 24, 18 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2"/>
+    </pattern>
+    <filter id="knitShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#1A1816" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="240" cy="522" rx="132" ry="15" fill="#1A1816" opacity="0.07"/>
+
+  <g filter="url(#knitShadow)">
+    <!-- Sleeves (raglan knit) -->
+    <path d="M156 144 L86 218 L76 410 L122 414 L152 256 Z" fill="#D5C8B3" stroke="#9B8C74" stroke-width="1.8"/>
+    <path d="M324 144 L394 218 L404 410 L358 414 L328 256 Z" fill="#D5C8B3" stroke="#9B8C74" stroke-width="1.8"/>
+    <!-- Ribbed Cuffs -->
+    <rect x="76" y="384" width="46" height="30" rx="3" transform="rotate(4 99 399)" fill="#C6B79F" stroke="#9B8C74" stroke-width="1.4"/>
+    <rect x="358" y="384" width="46" height="30" rx="3" transform="rotate(-4 381 399)" fill="#C6B79F" stroke="#9B8C74" stroke-width="1.4"/>
+
+    <!-- Sweater Body -->
+    <path d="M156 144 L196 122 Q240 144 284 122 L324 144 L334 468 L146 468 Z" fill="url(#oatmeal)" stroke="#9B8C74" stroke-width="1.8"/>
+    <path d="M156 144 L196 122 Q240 144 284 122 L324 144 L334 468 L146 468 Z" fill="url(#cablePattern)"/>
+
+    <!-- Vertical Center Cable Braid Highlights -->
+    <path d="M240 156 L240 434" stroke="#8E7E67" stroke-opacity="0.3" stroke-width="12" stroke-dasharray="10 8" stroke-linecap="round"/>
+    <path d="M192 162 L188 434" stroke="#8E7E67" stroke-opacity="0.22" stroke-width="8" stroke-dasharray="9 7" stroke-linecap="round"/>
+    <path d="M288 162 L292 434" stroke="#8E7E67" stroke-opacity="0.22" stroke-width="8" stroke-dasharray="9 7" stroke-linecap="round"/>
+
+    <!-- Ribbed Crew Neck -->
+    <path d="M192 122 Q240 156 288 122 Q278 106 240 112 Q202 106 192 122 Z" fill="#B5A48B" stroke="#8E7E67" stroke-width="1.6"/>
+    <path d="M204 120 Q240 140 276 120" fill="none" stroke="#EFE6D8" stroke-width="3" stroke-dasharray="3 3"/>
+
+    <!-- Ribbed Bottom Hem -->
+    <rect x="146" y="438" width="188" height="32" rx="4" fill="#C6B79F" stroke="#9B8C74" stroke-width="1.5"/>
+    <path d="M158 440 V468 M170 440 V468 M182 440 V468 M194 440 V468 M206 440 V468 M218 440 V468 M230 440 V468 M242 440 V468 M254 440 V468 M266 440 V468 M278 440 V468 M290 440 V468 M302 440 V468 M314 440 V468 M326 440 V468" stroke="#8E7E67" stroke-opacity="0.4" stroke-width="1.2"/>
+  </g>
+
+  <text x="240" y="564" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5E5850" letter-spacing="2">ARCHIVE NO. 02 · 1986 CASHMERE KNIT</text>
+</svg>

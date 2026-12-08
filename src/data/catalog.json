@@ -1,0 +1,194 @@
+[
+  {
+    "id": "vintage-chore-94",
+    "sku": "SF-01-1994",
+    "title": "1994 French Workwear Chore Jacket",
+    "era": "Mid-1990s",
+    "brand": "Atelier Bleu Lyon",
+    "category": "Outerwear",
+    "tagSize": "L",
+    "measurements": {
+      "chestFlatCm": 50,
+      "lengthCm": 68,
+      "shoulderCm": 44
+    },
+    "stretch": "none",
+    "fabric": "100% heavy cotton moleskin twill",
+    "condition": "Excellent Vintage",
+    "conditionNote": "Soft sun-faded patina along cuffs; original corozo buttons intact.",
+    "priceUsd": 92,
+    "sustainability": {
+      "co2KgSaved": 18.5,
+      "waterLitersSaved": 3700,
+      "sourceNote": "Estimated avoided impact vs. new heavyweight cotton jacket (WRAP UK Textiles 2030 & UNEP lifecycle averages)."
+    },
+    "garmentImage": "/garments/chore-jacket.svg",
+    "visual": {
+      "primaryColor": "#284B70",
+      "secondaryColor": "#1E3A57",
+      "accentColor": "#D6C5A3",
+      "pattern": "solid-twill",
+      "silhouette": "chore-jacket"
+    }
+  },
+  {
+    "id": "cashmere-knit-80s",
+    "sku": "SF-02-1986",
+    "title": "1980s Oatmeal Cashmere Fisherman Knit",
+    "era": "Late 1980s",
+    "brand": "Hawick Heritage Mill",
+    "category": "Knitwear",
+    "tagSize": "M",
+    "measurements": {
+      "chestFlatCm": 46,
+      "lengthCm": 59,
+      "shoulderCm": 40
+    },
+    "stretch": "medium",
+    "fabric": "100% Scottish 2-ply cashmere",
+    "condition": "Very Good",
+    "conditionNote": "Gently felted from vintage washing—denser drape and runs smaller than tag.",
+    "priceUsd": 118,
+    "sustainability": {
+      "co2KgSaved": 22.4,
+      "waterLitersSaved": 2900,
+      "sourceNote": "Estimated avoided impact vs. new wool/cashmere knitwear (WRAP UK Textiles 2030 & Quantis fiber benchmarks)."
+    },
+    "garmentImage": "/garments/cashmere-knit.svg",
+    "visual": {
+      "primaryColor": "#D9CEBC",
+      "secondaryColor": "#C2B39C",
+      "accentColor": "#8E7E67",
+      "pattern": "cable-knit",
+      "silhouette": "knit-sweater"
+    }
+  },
+  {
+    "id": "silk-camp-y2k",
+    "sku": "SF-03-2001",
+    "title": "Y2K Raw Silk Camp-Collar Shirt",
+    "era": "Early 2000s",
+    "brand": "Studio Koto",
+    "category": "Shirting",
+    "tagSize": "S",
+    "measurements": {
+      "chestFlatCm": 55,
+      "lengthCm": 70,
+      "shoulderCm": 47
+    },
+    "stretch": "none",
+    "fabric": "100% raw bourette silk",
+    "condition": "Mint Archive",
+    "conditionNote": "Intentionally boxy resort silhouette; measures two sizes wider than modern S.",
+    "priceUsd": 68,
+    "sustainability": {
+      "co2KgSaved": 12.1,
+      "waterLitersSaved": 2400,
+      "sourceNote": "Estimated avoided impact vs. newly produced silk shirt (UNEP Sustainable Fashion lifecycle ranges)."
+    },
+    "garmentImage": "/garments/silk-camp-shirt.svg",
+    "visual": {
+      "primaryColor": "#53725C",
+      "secondaryColor": "#3F5947",
+      "accentColor": "#E3DAC8",
+      "pattern": "botanical-weave",
+      "silhouette": "camp-shirt"
+    }
+  },
+  {
+    "id": "terracotta-blazer-90s",
+    "sku": "SF-04-1992",
+    "title": "1990s Terracotta Unstructured Linen Blazer",
+    "era": "Early 1990s",
+    "brand": "Casa Verano Milano",
+    "category": "Tailoring",
+    "tagSize": "XL",
+    "measurements": {
+      "chestFlatCm": 59,
+      "lengthCm": 76,
+      "shoulderCm": 49
+    },
+    "stretch": "none",
+    "fabric": "100% Belgian heavyweight linen",
+    "condition": "Excellent Vintage",
+    "conditionNote": "Unlined breathable weave with relaxed shoulder; true to modern XL.",
+    "priceUsd": 134,
+    "sustainability": {
+      "co2KgSaved": 24.8,
+      "waterLitersSaved": 3200,
+      "sourceNote": "Estimated avoided impact vs. new tailored linen blazer (WRAP UK Textiles 2030 & European Flax LCA)."
+    },
+    "garmentImage": "/garments/terracotta-blazer.svg",
+    "visual": {
+      "primaryColor": "#B85C38",
+      "secondaryColor": "#944627",
+      "accentColor": "#3B2820",
+      "pattern": "linen-slub",
+      "silhouette": "linen-blazer"
+    }
+  },
+  {
+    "id": "breton-tee-03",
+    "sku": "SF-05-2003",
+    "title": "Early-2000s Breton Heavy Jersey Tee",
+    "era": "2003",
+    "brand": "Mer & Côte",
+    "category": "Tops",
+    "tagSize": "M",
+    "measurements": {
+      "chestFlatCm": 51,
+      "lengthCm": 65,
+      "shoulderCm": 45
+    },
+    "stretch": "low",
+    "fabric": "100% combed organic cotton jersey (260 gsm)",
+    "condition": "Very Good",
+    "conditionNote": "Crisp boat-neck collar with soft laundered handfeel; true modern M.",
+    "priceUsd": 44,
+    "sustainability": {
+      "co2KgSaved": 7.6,
+      "waterLitersSaved": 2700,
+      "sourceNote": "Estimated avoided impact vs. new cotton t-shirt (Water Footprint Network & WRAP UK Textiles 2030)."
+    },
+    "garmentImage": "/garments/breton-tee.svg",
+    "visual": {
+      "primaryColor": "#F4EFE6",
+      "secondaryColor": "#2F2621",
+      "accentColor": "#A54A2A",
+      "pattern": "breton-stripe",
+      "silhouette": "breton-tee"
+    }
+  },
+  {
+    "id": "velvet-vest-70s",
+    "sku": "SF-06-1978",
+    "title": "1970s Mulberry Velvet Studio Vest",
+    "era": "Late 1970s",
+    "brand": "Soho Loom Archive",
+    "category": "Layering",
+    "tagSize": "L",
+    "measurements": {
+      "chestFlatCm": 61,
+      "lengthCm": 67,
+      "shoulderCm": 43
+    },
+    "stretch": "low",
+    "fabric": "85% cotton velvet, 15% viscose lining",
+    "condition": "Good Vintage",
+    "conditionNote": "Generous 70s layering cut with deep patch pockets; fits modern XL–2XL.",
+    "priceUsd": 78,
+    "sustainability": {
+      "co2KgSaved": 14.3,
+      "waterLitersSaved": 2150,
+      "sourceNote": "Estimated avoided impact vs. new cotton-blend layering vest (WRAP UK Textiles 2030 averages)."
+    },
+    "garmentImage": "/garments/velvet-vest.svg",
+    "visual": {
+      "primaryColor": "#63283B",
+      "secondaryColor": "#471A29",
+      "accentColor": "#D4AF6A",
+      "pattern": "velvet-sheen",
+      "silhouette": "studio-vest"
+    }
+  }
+]

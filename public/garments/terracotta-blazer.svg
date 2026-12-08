@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="1990s Terracotta Unstructured Linen Blazer">
+  <rect width="480" height="600" fill="#F4EFE7"/>
+  <defs>
+    <linearGradient id="terraLinen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C86A45"/>
+      <stop offset="55%" stop-color="#B85C38"/>
+      <stop offset="100%" stop-color="#944627"/>
+    </linearGradient>
+    <pattern id="linenGrid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="6" x2="12" y2="6" stroke="#FFF4EB" stroke-opacity="0.08" stroke-width="1"/>
+      <line x1="6" y1="0" x2="6" y2="12" stroke="#3B2820" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="blazerShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#1A1816" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="240" cy="534" rx="146" ry="15" fill="#1A1816" opacity="0.07"/>
+
+  <g filter="url(#blazerShadow)">
+    <!-- Tailored Sleeves -->
+    <path d="M138 134 L74 206 L64 416 L112 422 L144 252 Z" fill="#A6502F" stroke="#6E311A" stroke-width="1.8"/>
+    <path d="M342 134 L406 206 L416 416 L368 422 L336 252 Z" fill="#A6502F" stroke="#6E311A" stroke-width="1.8"/>
+
+    <!-- Blazer Body (slightly curved hem) -->
+    <path d="M138 134 L196 112 L240 264 L284 112 L342 134 L350 478 Q346 498 318 498 L252 496 Q240 494 240 478 Q240 494 228 496 L162 498 Q134 498 130 478 Z" fill="url(#terraLinen)" stroke="#6E311A" stroke-width="1.8"/>
+    <path d="M138 134 L196 112 L240 264 L284 112 L342 134 L350 478 Q346 498 318 498 L252 496 Q240 494 240 478 Q240 494 228 496 L162 498 Q134 498 130 478 Z" fill="url(#linenGrid)"/>
+
+    <!-- Inner V Neckline -->
+    <path d="M198 112 L240 256 L282 112 Q240 124 198 112 Z" fill="#7D381F"/>
+
+    <!-- Notch Lapels -->
+    <path d="M196 112 L168 168 L186 184 L170 206 L236 274 L240 262 Z" fill="#C96D49" stroke="#6E311A" stroke-width="1.6"/>
+    <path d="M284 112 L312 168 L294 184 L310 206 L244 274 L240 262 Z" fill="#C96D49" stroke="#6E311A" stroke-width="1.6"/>
+
+    <!-- Chest Welt Pocket -->
+    <line x1="274" y1="218" x2="322" y2="210" stroke="#6E311A" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Lower Flap Pockets -->
+    <rect x="150" y="362" width="66" height="16" rx="2" fill="#A6502F" stroke="#6E311A" stroke-width="1.5"/>
+    <rect x="264" y="362" width="66" height="16" rx="2" fill="#A6502F" stroke="#6E311A" stroke-width="1.5"/>
+
+    <!-- Horn Buttons -->
+    <circle cx="240" cy="304" r="7" fill="#3B2820" stroke="#D19A72" stroke-width="1.2"/>
+    <circle cx="240" cy="364" r="7" fill="#3B2820" stroke="#D19A72" stroke-width="1.2"/>
+  </g>
+
+  <text x="240" y="564" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5E5850" letter-spacing="2">ARCHIVE NO. 04 · 1992 LINEN BLAZER</text>
+</svg>

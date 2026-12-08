@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Georgia", "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-cream: #F8F5F0;
+  --color-cream-dark: #EFEAE1;
+  --color-ink: #1A1816;
+  --color-ink-muted: #5E5850;
+  --color-terracotta: #B85C38;
+  --color-terracotta-dark: #944627;
+  --color-sage: #4B6B53;
+  --color-sage-light: #E8F0EA;
+  --color-amber-warn: #A86416;
+  --color-amber-bg: #FDF4E3;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+  }
+}
+
+/* Custom subtle range slider for comparison handle fallback & accessibility */
+input[type="range"].compare-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+
+input[type="range"].compare-range:focus {
+  outline: none;
+}
+
+/* Editorial hairline pattern */
+.bg-editorial-grid {
+  background-image: radial-gradient(rgba(26, 24, 22, 0.06) 1px, transparent 1px);
+  background-size: 20px 20px;
+}

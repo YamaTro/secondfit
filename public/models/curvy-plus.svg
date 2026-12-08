@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" width="480" height="640" role="img" aria-label="Curvy-Plus adult model preset">
+  <defs>
+    <linearGradient id="bgCurvy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F1E9"/>
+      <stop offset="100%" stop-color="#E9E1D5"/>
+    </linearGradient>
+    <radialGradient id="spotCurvy" cx="50%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="640" fill="url(#bgCurvy)"/>
+  <rect width="480" height="640" fill="url(#spotCurvy)"/>
+  <line x1="0" y1="564" x2="480" y2="564" stroke="#D5CBBC" stroke-width="1"/>
+  <ellipse cx="240" cy="574" rx="92" ry="12" fill="#1A1816" opacity="0.11"/>
+
+  <!-- Natural curls crown -->
+  <circle cx="240" cy="112" r="44" fill="#171210"/>
+  <circle cx="204" cy="118" r="18" fill="#171210"/>
+  <circle cx="276" cy="118" r="18" fill="#171210"/>
+  <circle cx="212" cy="92" r="16" fill="#171210"/>
+  <circle cx="268" cy="92" r="16" fill="#171210"/>
+
+  <!-- Neck -->
+  <rect x="224" y="148" width="32" height="30" rx="12" fill="#683F28"/>
+
+  <!-- Head -->
+  <ellipse cx="240" cy="126" rx="31" ry="34" fill="#7A4B31"/>
+  <path d="M227 127 Q231 125 234 127" fill="none" stroke="#24140C" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M246 127 Q249 125 253 127" fill="none" stroke="#24140C" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M233 142 Q240 147 247 142" fill="none" stroke="#4D2618" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Arms (inclusive proportions) -->
+  <path d="M166 178 L134 272 L140 368 L164 368 L168 278 L184 222 Z" fill="#7A4B31"/>
+  <path d="M314 178 L346 272 L340 368 L316 368 L312 278 L296 222 Z" fill="#7A4B31"/>
+
+  <!-- Trousers (curvy hip & leg line) -->
+  <path d="M174 340 Q158 386 168 446 L178 554 L228 554 L240 426 L252 554 L302 554 L312 446 Q322 386 306 340 Z" fill="#363330"/>
+  <line x1="240" y1="340" x2="240" y2="420" stroke="#242220" stroke-width="1.5"/>
+  <!-- Shoes -->
+  <ellipse cx="203" cy="562" rx="25" ry="8" fill="#1F1D1B"/>
+  <ellipse cx="277" cy="562" rx="25" ry="8" fill="#1F1D1B"/>
+
+  <!-- Base Studio Tee (curvy torso drape) -->
+  <path d="M164 178 L214 166 Q240 186 266 166 L316 178 L334 232 L308 242 L298 218 Q312 278 308 344 L172 344 Q168 278 182 218 L172 242 L146 232 Z" fill="#EFEAE1" stroke="#D1C7B8" stroke-width="1.5"/>
+
+  <text x="24" y="614" font-family="ui-monospace, monospace" font-size="11" fill="#7A7268" letter-spacing="1.2">PRESET · CURVY-PLUS (168 CM / CHEST 112 CM)</text>
+</svg>
